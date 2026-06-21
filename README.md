@@ -4,7 +4,10 @@ This repository contains a reconstructed and organizer-rerunnable version of our
 
 ## Purpose
 
-This repository is intended for reproducibility and organizer verification. It is not presented as a later improved prompt variant or a post-hoc optimized public release. Instead, it is the recovered inference path prepared to reproduce the early submission-stage behavior as closely as possible with public components and clear execution instructions.
+This repository is prepared for reproducibility and organizer verification of our DDL-X Track 3 submission. It provides the submitted inference pipeline, configuration description, execution instructions, and reference prediction archive for post-challenge verification.
+
+This repository is not a later improved prompt variant or a post-hoc optimized public release. The code and configuration are intended to reproduce the behavior of our valid leaderboard submission using public model components and clear execution instructions.
+
 
 ## What this repository provides
 
