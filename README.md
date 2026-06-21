@@ -1,4 +1,4 @@
-# DDL-X Track 3: Reconstructed Early Submission Version
+# DDL-X Track 3 Solution for Post-Challenge Verification
 
 This repository contains a reconstructed and organizer-rerunnable version of our early submission pipeline for the IJCAI 2026 DDL-X Track 3 challenge.
 
